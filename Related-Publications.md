@@ -14,3 +14,5 @@ available from: [http://arxiv.org/abs/1511.04306](<http://arxiv.org/abs/1511.043
 
 Avital Sternin; Sebastian Stober; Jessica A. Grahn & Adrian M. Owen. **Tempo Estimation from the EEG Signal during Perception and Imagination of Music.** In: 1st International Workshop on Brain-Computer Music Interfacing / 11th International Symposium on Computer Music Multidisciplinary Research (BCMI/CMMR’15), 2015.  
 available from: [http://bib.sebastianstober.de/bcmi2015.pdf](<http://bib.sebastianstober.de/bcmi2015.pdf>)
+
+(Please contact us, if you would like to add further publications!)
